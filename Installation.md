@@ -19,7 +19,7 @@ $ ln -sf ~/GitHub/awscli-aliases/alias ~/.aws/cli/alias
 cd ~/GitHub/awscli-aliases
 git pull
 ```
-## Manual
+# Manual
 Requires downloading the file again to get the updates:
 ```bash
 $ mkdir -p ~/.aws/cli
