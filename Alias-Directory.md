@@ -5,6 +5,7 @@ The commands are broken up in two groups.  Ones that require passing of a variab
 * `ami-owner` - List the Owner of an AMI
 * `de-auth` - Decode Authorization Messages
 * `id-dns` - Instance ID to Instance DNS Conversion
+* `id-eni` - Instance ID to Instance ENI Conversion
 
 ## Standalone
 * `whoami` = List your credentials
