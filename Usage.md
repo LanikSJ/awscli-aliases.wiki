@@ -1,11 +1,24 @@
 # Usage
 ## GitHub Managed
-Requires pull the latest updates to keep current:
+Requires updating from GitHub to keep current (GitHub Credentials Required):
+### SSH
 ```bash
-$ mkdir -p GitHub; cd GitHub
+$ mkdir -p ~/GitHub; cd ~/GitHub
+$ git clone git@github.com:LanikSJ/awscli-aliases
+$ mkdir -p ~/.aws/cli
+$ ln -sf ~/GitHub/awscli-aliases/alias ~/.aws/cli/alias
+```
+### HTTPS
+```bash
+$ mkdir -p ~/GitHub; cd ~/GitHub
 $ git clone https://github.com/LanikSJ/awscli-aliases
 $ mkdir -p ~/.aws/cli
 $ ln -sf ~/GitHub/awscli-aliases/alias ~/.aws/cli/alias
+```
+### Update Using:
+```bash
+cd ~/GitHub/awscli-aliases
+git pull
 ```
 ## Manual
 Requires downloading the file again to get the updates:
