@@ -13,3 +13,8 @@ Requires downloading the file again to get the updates:
 $ mkdir -p ~/.aws/cli
 $ wget -O ~/.aws/cli/alias https://raw.githubusercontent.com/LanikSJ/awscli-aliases/master/alias
 ```
+## Testing
+Test to make sure aliases work (AWS Credentials Required):
+```bash
+aws whoami
+```
