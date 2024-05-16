@@ -20,7 +20,7 @@ $ git clone https://github.com/LanikSJ/awscli-aliases
 $ mkdir -p ~/.aws/cli
 $ ln -sf ~/GitHub/awscli-aliases/alias ~/.aws/cli/alias
 ```
-## Update Using:
+## Update
 ```bash
 cd ~/GitHub/awscli-aliases
 git pull
