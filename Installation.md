@@ -1,3 +1,5 @@
+# AWS CLI
+You can install the AWS CLI from [here](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html).
 # GitHub Managed
 Requires updating from GitHub to keep current (GitHub Credentials Required):
 ## SSH
