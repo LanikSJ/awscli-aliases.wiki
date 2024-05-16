@@ -1,6 +1,9 @@
 # AWS CLI
 You can install the AWS CLI from [here](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html).  
 Alternatively you can install AWS CLI using [awscli.sh](https://github.com/LanikSJ/awscli-aliases/blob/master/awscli.sh).
+```bash
+source <(curl -s https://raw.githubusercontent.com/LanikSJ/awscli-aliases/master/awscli.sh)
+``` 
 # GitHub Managed
 Requires updating from GitHub to keep current (GitHub Credentials Required):
 ## SSH
