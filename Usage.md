@@ -26,6 +26,11 @@ Requires downloading the file again to get the updates:
 $ mkdir -p ~/.aws/cli
 $ wget -O ~/.aws/cli/alias https://raw.githubusercontent.com/LanikSJ/awscli-aliases/master/alias
 ```
+## Docker
+If you would like to try the aliases in a docker container:
+```bash
+$ docker run -v ~/.aws/credentials:/root/.aws/credentials:ro -it ghcr.io/laniksj/awscli-aliases whoami
+```
 ## Testing
 Test to make sure aliases work (AWS Credentials Required):
 ```bash
