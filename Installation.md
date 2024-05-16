@@ -1,21 +1,20 @@
-# Installation
-## GitHub Managed
+# GitHub Managed
 Requires updating from GitHub to keep current (GitHub Credentials Required):
-### SSH
+## SSH
 ```bash
 $ mkdir -p ~/GitHub; cd ~/GitHub
 $ git clone git@github.com:LanikSJ/awscli-aliases
 $ mkdir -p ~/.aws/cli
 $ ln -sf ~/GitHub/awscli-aliases/alias ~/.aws/cli/alias
 ```
-### HTTPS
+## HTTPS
 ```bash
 $ mkdir -p ~/GitHub; cd ~/GitHub
 $ git clone https://github.com/LanikSJ/awscli-aliases
 $ mkdir -p ~/.aws/cli
 $ ln -sf ~/GitHub/awscli-aliases/alias ~/.aws/cli/alias
 ```
-### Update Using:
+## Update Using:
 ```bash
 cd ~/GitHub/awscli-aliases
 git pull
