@@ -12,6 +12,9 @@ Currently all inputs need to be exact no partial matches.
 * `dns-id` - Instance DNS to Instance ID Conversion
 * `name-dns` - Instance Name to Instance DNS Conversion
 * `name-id` - Instance Name to Instance ID Conversion
+* `name-ip` - Instance Name to Instance IP Conversion
+* `name-key` - Instance Name to Instance Key Conversion
+* `name-list` - List of Instances Matching a Name (same as `name-ip`)
 * `sg-id` - Security Group (SG) Name to SG ID Conversion
 * `sg-rules` - SG ID to SG Rules Conversion
 
