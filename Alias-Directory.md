@@ -1,5 +1,6 @@
 # List of All Aliases
-The commands are broken up in two groups.  Ones that require passing of a variable such as instance ID.  Currently all inputs need to be exact no partial matches.
+The commands are broken up in two groups.  Ones that require passing of a variable such as Instance ID.
+Currently all inputs need to be exact no partial matches.
 
 ## Input Required Commands
 * `ami-owner` - List the Owner of an AMI
@@ -9,7 +10,10 @@ The commands are broken up in two groups.  Ones that require passing of a variab
 * `id-name` - Instance ID to Instance Name Conversion
 * `id-key` - Instance ID to Instance Key Conversion
 * `dns-id` - Instance DNS to Instance ID Conversion
+* `name-dns` - Instance Name to Instance DNS Conversion
+* `name-id` - Instance Name to Instance ID Conversion
 * `sg-id` - Security Group (SG) Name to SG ID Conversion
+* `sg-rules` - SG ID to SG Rules Conversion
 
 ## Standalone Commands
 * `whoami` = List your credentials
