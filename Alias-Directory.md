@@ -9,7 +9,7 @@ The commands are broken up in two groups.  Ones that require passing of a variab
 * `id-name` - Instance ID to Instance Name Conversion
 * `id-key` - Instance ID to Instance Key Conversion
 * `dns-id` - Instance DNS to Instance ID Conversion
-* `sg-id` - Security Group Name to Security Group Conversion
+* `sg-id` - Security Group (SG) Name to SG ID Conversion
 
 ## Standalone Commands
 * `whoami` = List your credentials
