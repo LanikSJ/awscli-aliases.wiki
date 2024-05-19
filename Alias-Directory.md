@@ -2,6 +2,11 @@
 The commands are broken up in two groups.  Ones that require passing of a variable such as Instance ID.
 Currently all inputs need to be exact no partial matches.  These are just a few examples to start with.
 
+Every command below should be preceded with `aws` for example: 
+```bash
+aws whoami
+```
+
 ## Input Required Commands
 * `ami-owner` - List the Owner of an AMI
 * `de-auth` - Decode Authorization Messages
