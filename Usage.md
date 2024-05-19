@@ -9,4 +9,4 @@ Test to make sure aliases work (AWS Credentials and [Installation](https://githu
 aws whoami
 ```
 
-You can find further Examples in the [Alias Directory](Alias Directory)
+You can find further Examples in the [Alias Directory](https://github.com/LanikSJ/awscli-aliases/wiki/Alias-Directory).
