@@ -15,37 +15,20 @@ Currently all inputs need to be exact no partial matches.  These are just a few 
 * `name-ip` - Instance Name to Instance IP Conversion
 * `name-key` - Instance Name to Instance Key Conversion
 * `name-list` - List of Instances Matching a Name (same as `name-ip`)
+* `image-id` - Instance ID to Image ID Conversion
+* `ip-dns` - Private IP to Instance DNS Conversion
 * `ip-id` - Instance IP to Instance ID Conversion
-
+* `ip-key` - Private IP to Instance Key Conversion
+* `ip-name` - Private IP to Instance Name Conversion 
+* `ip-sgid` - Private IP to SecurityGroup ID Conversion
 * `sg-id` - Security Group (SG) Name to SG ID Conversion
 * `sg-rules` - SG ID to SG Rules Conversion
-
-# Instance Name from Private IP
-ip-name 
-
-# Instance DNS from Private IP
-ip-dns
-
-# SecurityGroup ID from Private IP
-ip-sgid
-
-# Instance Key from Private IP
-ip-key 
-
-# List Image ID for an Instance ID
-image-id
-
-# List or Set Your Region
-region 
-
-
-
-
+* `region` - List or Set Your Region Based on Input
 
 ## Standalone Commands
 * `ebs-volumes` - List EC2 Volumes
 * `ecr-login` - Docker ECR Login on Current Account
-* `iam-keys List IAM Access Keys
+* `iam-keys` - List IAM Access Keys
 * `instance-size` - List Instance Size by Name
 * `list-azs` - List All Availability Zones
 * `net-acls` - List Network ACLs
