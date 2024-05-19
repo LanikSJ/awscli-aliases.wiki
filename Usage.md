@@ -8,3 +8,5 @@ Test to make sure aliases work (AWS Credentials and [Installation](https://githu
 ```bash
 aws whoami
 ```
+
+You can find further Examples in the [Alias Directory](Alias Directory)
